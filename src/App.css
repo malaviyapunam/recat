@@ -1,0 +1,25 @@
+.movie-card .hover-zoom:hover {
+  transform: scale(1.03);
+}
+
+.movie-card .btn {
+  width: 35px;
+  height: 35px;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.movie-card .card-body {
+  padding: 1rem;
+}
+
+.movie-card .card-title {
+  margin-bottom: 0.75rem;
+}
+
+.movie-card .badge {
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
